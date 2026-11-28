@@ -1,334 +1,330 @@
 {
  "palavras": [
   {
-   "palavra": "Cara,",
-   "inicio": 0.0,
-   "fim": 0.36
-  },
-  {
    "palavra": "você",
-   "inicio": 0.68,
-   "fim": 0.98
+   "inicio": 0.1,
+   "fim": 0.4
   },
   {
    "palavra": "é",
-   "inicio": 0.98,
-   "fim": 1.08
+   "inicio": 0.4,
+   "fim": 0.5
   },
   {
    "palavra": "a",
-   "inicio": 1.08,
-   "fim": 1.16
+   "inicio": 0.5,
+   "fim": 0.58
   },
   {
    "palavra": "perfua",
-   "inicio": 1.16,
-   "fim": 1.5
+   "inicio": 0.58,
+   "fim": 0.92
   },
   {
    "palavra": "favorita",
-   "inicio": 1.5,
-   "fim": 2.14
+   "inicio": 0.92,
+   "fim": 1.56
   },
   {
    "palavra": "de",
-   "inicio": 2.14,
-   "fim": 2.32
+   "inicio": 1.56,
+   "fim": 1.74
   },
   {
    "palavra": "alguém,",
-   "inicio": 2.32,
-   "fim": 2.56
+   "inicio": 1.74,
+   "fim": 1.98
   },
   {
    "palavra": "e",
-   "inicio": 3.08,
-   "fim": 3.18
+   "inicio": 2.5,
+   "fim": 2.6
   },
   {
    "palavra": "nem",
-   "inicio": 3.18,
-   "fim": 3.4
+   "inicio": 2.6,
+   "fim": 2.82
   },
   {
    "palavra": "sabe.",
-   "inicio": 3.4,
-   "fim": 3.86
+   "inicio": 2.82,
+   "fim": 3.28
   },
   {
    "palavra": "Tem",
-   "inicio": 4.54,
-   "fim": 4.72
+   "inicio": 3.96,
+   "fim": 4.14
   },
   {
    "palavra": "gente",
-   "inicio": 4.72,
-   "fim": 4.96
+   "inicio": 4.14,
+   "fim": 4.38
   },
   {
    "palavra": "que",
-   "inicio": 4.96,
-   "fim": 5.18
+   "inicio": 4.38,
+   "fim": 4.6
   },
   {
    "palavra": "sorri",
-   "inicio": 5.18,
-   "fim": 5.48
+   "inicio": 4.6,
+   "fim": 4.9
   },
   {
    "palavra": "quando",
-   "inicio": 5.48,
-   "fim": 5.68
+   "inicio": 4.9,
+   "fim": 5.1
   },
   {
    "palavra": "seu",
-   "inicio": 5.68,
-   "fim": 5.86
+   "inicio": 5.1,
+   "fim": 5.28
   },
   {
    "palavra": "nome",
-   "inicio": 5.86,
-   "fim": 6.08
+   "inicio": 5.28,
+   "fim": 5.5
   },
   {
    "palavra": "aparece",
-   "inicio": 6.08,
-   "fim": 6.44
+   "inicio": 5.5,
+   "fim": 5.86
   },
   {
    "palavra": "no",
-   "inicio": 6.44,
-   "fim": 6.58
+   "inicio": 5.86,
+   "fim": 6.0
   },
   {
    "palavra": "celular,",
-   "inicio": 6.58,
-   "fim": 6.98
+   "inicio": 6.0,
+   "fim": 6.4
   },
   {
    "palavra": "que",
-   "inicio": 7.62,
-   "fim": 7.74
+   "inicio": 7.04,
+   "fim": 7.16
   },
   {
    "palavra": "guarda",
-   "inicio": 7.74,
-   "fim": 8.08
+   "inicio": 7.16,
+   "fim": 7.5
   },
   {
    "palavra": "o",
-   "inicio": 8.08,
-   "fim": 8.14
+   "inicio": 7.5,
+   "fim": 7.56
   },
   {
    "palavra": "seu",
-   "inicio": 8.14,
-   "fim": 8.32
+   "inicio": 7.56,
+   "fim": 7.74
   },
   {
    "palavra": "áudio",
-   "inicio": 8.32,
-   "fim": 8.58
+   "inicio": 7.74,
+   "fim": 8.0
   },
   {
    "palavra": "para",
-   "inicio": 8.58,
-   "fim": 8.74
+   "inicio": 8.0,
+   "fim": 8.16
   },
   {
    "palavra": "ouvir",
-   "inicio": 8.74,
-   "fim": 9.02
+   "inicio": 8.16,
+   "fim": 8.44
   },
   {
    "palavra": "de",
-   "inicio": 9.02,
-   "fim": 9.16
+   "inicio": 8.44,
+   "fim": 8.58
   },
   {
    "palavra": "novo,",
-   "inicio": 9.16,
-   "fim": 9.44
+   "inicio": 8.58,
+   "fim": 8.86
   },
   {
    "palavra": "que",
-   "inicio": 10.06,
-   "fim": 10.2
+   "inicio": 9.48,
+   "fim": 9.62
   },
   {
    "palavra": "conta",
-   "inicio": 10.2,
-   "fim": 10.44
+   "inicio": 9.62,
+   "fim": 9.86
   },
   {
    "palavra": "para",
-   "inicio": 10.44,
-   "fim": 10.82
+   "inicio": 9.86,
+   "fim": 10.24
   },
   {
    "palavra": "todo",
-   "inicio": 10.82,
-   "fim": 11.12
+   "inicio": 10.24,
+   "fim": 10.54
   },
   {
    "palavra": "mundo",
-   "inicio": 11.12,
-   "fim": 11.4
+   "inicio": 10.54,
+   "fim": 10.82
   },
   {
    "palavra": "das",
-   "inicio": 11.4,
-   "fim": 11.56
+   "inicio": 10.82,
+   "fim": 10.98
   },
   {
    "palavra": "suas",
-   "inicio": 11.56,
-   "fim": 11.8
+   "inicio": 10.98,
+   "fim": 11.22
   },
   {
    "palavra": "conquistas,",
-   "inicio": 11.8,
-   "fim": 12.3
+   "inicio": 11.22,
+   "fim": 11.72
   },
   {
    "palavra": "que",
-   "inicio": 12.9,
-   "fim": 13.04
+   "inicio": 12.32,
+   "fim": 12.46
   },
   {
    "palavra": "se",
-   "inicio": 13.04,
-   "fim": 13.2
+   "inicio": 12.46,
+   "fim": 12.62
   },
   {
    "palavra": "sente",
-   "inicio": 13.2,
-   "fim": 13.38
+   "inicio": 12.62,
+   "fim": 12.8
   },
   {
    "palavra": "em",
-   "inicio": 13.38,
-   "fim": 13.58
+   "inicio": 12.8,
+   "fim": 13.0
   },
   {
    "palavra": "casa",
-   "inicio": 13.58,
-   "fim": 13.86
+   "inicio": 13.0,
+   "fim": 13.28
   },
   {
    "palavra": "só",
-   "inicio": 13.86,
-   "fim": 14.12
+   "inicio": 13.28,
+   "fim": 13.54
   },
   {
    "palavra": "de",
-   "inicio": 14.12,
-   "fim": 14.24
+   "inicio": 13.54,
+   "fim": 13.66
   },
   {
    "palavra": "estar",
-   "inicio": 14.24,
-   "fim": 14.36
+   "inicio": 13.66,
+   "fim": 13.78
   },
   {
    "palavra": "com",
-   "inicio": 14.36,
-   "fim": 14.6
+   "inicio": 13.78,
+   "fim": 14.02
   },
   {
    "palavra": "você.",
-   "inicio": 14.6,
-   "fim": 15.02
+   "inicio": 14.02,
+   "fim": 14.44
   },
   {
    "palavra": "Então,",
-   "inicio": 15.76,
-   "fim": 16.28
+   "inicio": 15.18,
+   "fim": 15.7
   },
   {
    "palavra": "sorri.",
-   "inicio": 16.68,
-   "fim": 17.08
+   "inicio": 16.1,
+   "fim": 16.5
   },
   {
    "palavra": "Você",
-   "inicio": 17.76,
-   "fim": 18.08
+   "inicio": 17.18,
+   "fim": 17.5
   },
   {
    "palavra": "deixa",
-   "inicio": 18.08,
-   "fim": 18.34
+   "inicio": 17.5,
+   "fim": 17.76
   },
   {
    "palavra": "o",
-   "inicio": 18.34,
-   "fim": 18.48
+   "inicio": 17.76,
+   "fim": 17.9
   },
   {
    "palavra": "mundo",
-   "inicio": 18.48,
-   "fim": 18.62
+   "inicio": 17.9,
+   "fim": 18.04
   },
   {
    "palavra": "de",
-   "inicio": 18.62,
-   "fim": 18.78
+   "inicio": 18.04,
+   "fim": 18.2
   },
   {
    "palavra": "alguém",
-   "inicio": 18.78,
-   "fim": 18.94
+   "inicio": 18.2,
+   "fim": 18.36
   },
   {
    "palavra": "mais",
-   "inicio": 18.94,
-   "fim": 19.28
+   "inicio": 18.36,
+   "fim": 18.7
   },
   {
    "palavra": "bonito.",
-   "inicio": 19.28,
-   "fim": 19.6
+   "inicio": 18.7,
+   "fim": 19.02
   },
   {
    "palavra": "E",
-   "inicio": 20.62,
-   "fim": 20.78
+   "inicio": 20.04,
+   "fim": 20.2
   },
   {
    "palavra": "manda",
-   "inicio": 20.78,
-   "fim": 20.98
+   "inicio": 20.2,
+   "fim": 20.4
   },
   {
    "palavra": "isso",
-   "inicio": 20.98,
-   "fim": 21.16
+   "inicio": 20.4,
+   "fim": 20.58
   },
   {
    "palavra": "para",
-   "inicio": 21.16,
-   "fim": 21.34
+   "inicio": 20.58,
+   "fim": 20.76
   },
   {
    "palavra": "a",
-   "inicio": 21.34,
-   "fim": 21.6
+   "inicio": 20.76,
+   "fim": 21.02
   },
   {
    "palavra": "sua",
-   "inicio": 21.6,
-   "fim": 21.68
+   "inicio": 21.02,
+   "fim": 21.1
   },
   {
    "palavra": "pessoa",
-   "inicio": 21.68,
-   "fim": 22.04
+   "inicio": 21.1,
+   "fim": 21.46
   },
   {
    "palavra": "favorita.",
-   "inicio": 22.04,
-   "fim": 22.54
+   "inicio": 21.46,
+   "fim": 21.96
   }
- ]
+ ],
+ "obs": "Cortados os primeiros 0,58 s do wav (som solto antes da fala, lido como \"Cara,\"); tempos deslocados."
 }
