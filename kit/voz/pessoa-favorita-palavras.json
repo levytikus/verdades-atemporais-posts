@@ -1,0 +1,334 @@
+{
+ "palavras": [
+  {
+   "palavra": "Cara,",
+   "inicio": 0.0,
+   "fim": 0.36
+  },
+  {
+   "palavra": "você",
+   "inicio": 0.68,
+   "fim": 0.98
+  },
+  {
+   "palavra": "é",
+   "inicio": 0.98,
+   "fim": 1.08
+  },
+  {
+   "palavra": "a",
+   "inicio": 1.08,
+   "fim": 1.16
+  },
+  {
+   "palavra": "perfua",
+   "inicio": 1.16,
+   "fim": 1.5
+  },
+  {
+   "palavra": "favorita",
+   "inicio": 1.5,
+   "fim": 2.14
+  },
+  {
+   "palavra": "de",
+   "inicio": 2.14,
+   "fim": 2.32
+  },
+  {
+   "palavra": "alguém,",
+   "inicio": 2.32,
+   "fim": 2.56
+  },
+  {
+   "palavra": "e",
+   "inicio": 3.08,
+   "fim": 3.18
+  },
+  {
+   "palavra": "nem",
+   "inicio": 3.18,
+   "fim": 3.4
+  },
+  {
+   "palavra": "sabe.",
+   "inicio": 3.4,
+   "fim": 3.86
+  },
+  {
+   "palavra": "Tem",
+   "inicio": 4.54,
+   "fim": 4.72
+  },
+  {
+   "palavra": "gente",
+   "inicio": 4.72,
+   "fim": 4.96
+  },
+  {
+   "palavra": "que",
+   "inicio": 4.96,
+   "fim": 5.18
+  },
+  {
+   "palavra": "sorri",
+   "inicio": 5.18,
+   "fim": 5.48
+  },
+  {
+   "palavra": "quando",
+   "inicio": 5.48,
+   "fim": 5.68
+  },
+  {
+   "palavra": "seu",
+   "inicio": 5.68,
+   "fim": 5.86
+  },
+  {
+   "palavra": "nome",
+   "inicio": 5.86,
+   "fim": 6.08
+  },
+  {
+   "palavra": "aparece",
+   "inicio": 6.08,
+   "fim": 6.44
+  },
+  {
+   "palavra": "no",
+   "inicio": 6.44,
+   "fim": 6.58
+  },
+  {
+   "palavra": "celular,",
+   "inicio": 6.58,
+   "fim": 6.98
+  },
+  {
+   "palavra": "que",
+   "inicio": 7.62,
+   "fim": 7.74
+  },
+  {
+   "palavra": "guarda",
+   "inicio": 7.74,
+   "fim": 8.08
+  },
+  {
+   "palavra": "o",
+   "inicio": 8.08,
+   "fim": 8.14
+  },
+  {
+   "palavra": "seu",
+   "inicio": 8.14,
+   "fim": 8.32
+  },
+  {
+   "palavra": "áudio",
+   "inicio": 8.32,
+   "fim": 8.58
+  },
+  {
+   "palavra": "para",
+   "inicio": 8.58,
+   "fim": 8.74
+  },
+  {
+   "palavra": "ouvir",
+   "inicio": 8.74,
+   "fim": 9.02
+  },
+  {
+   "palavra": "de",
+   "inicio": 9.02,
+   "fim": 9.16
+  },
+  {
+   "palavra": "novo,",
+   "inicio": 9.16,
+   "fim": 9.44
+  },
+  {
+   "palavra": "que",
+   "inicio": 10.06,
+   "fim": 10.2
+  },
+  {
+   "palavra": "conta",
+   "inicio": 10.2,
+   "fim": 10.44
+  },
+  {
+   "palavra": "para",
+   "inicio": 10.44,
+   "fim": 10.82
+  },
+  {
+   "palavra": "todo",
+   "inicio": 10.82,
+   "fim": 11.12
+  },
+  {
+   "palavra": "mundo",
+   "inicio": 11.12,
+   "fim": 11.4
+  },
+  {
+   "palavra": "das",
+   "inicio": 11.4,
+   "fim": 11.56
+  },
+  {
+   "palavra": "suas",
+   "inicio": 11.56,
+   "fim": 11.8
+  },
+  {
+   "palavra": "conquistas,",
+   "inicio": 11.8,
+   "fim": 12.3
+  },
+  {
+   "palavra": "que",
+   "inicio": 12.9,
+   "fim": 13.04
+  },
+  {
+   "palavra": "se",
+   "inicio": 13.04,
+   "fim": 13.2
+  },
+  {
+   "palavra": "sente",
+   "inicio": 13.2,
+   "fim": 13.38
+  },
+  {
+   "palavra": "em",
+   "inicio": 13.38,
+   "fim": 13.58
+  },
+  {
+   "palavra": "casa",
+   "inicio": 13.58,
+   "fim": 13.86
+  },
+  {
+   "palavra": "só",
+   "inicio": 13.86,
+   "fim": 14.12
+  },
+  {
+   "palavra": "de",
+   "inicio": 14.12,
+   "fim": 14.24
+  },
+  {
+   "palavra": "estar",
+   "inicio": 14.24,
+   "fim": 14.36
+  },
+  {
+   "palavra": "com",
+   "inicio": 14.36,
+   "fim": 14.6
+  },
+  {
+   "palavra": "você.",
+   "inicio": 14.6,
+   "fim": 15.02
+  },
+  {
+   "palavra": "Então,",
+   "inicio": 15.76,
+   "fim": 16.28
+  },
+  {
+   "palavra": "sorri.",
+   "inicio": 16.68,
+   "fim": 17.08
+  },
+  {
+   "palavra": "Você",
+   "inicio": 17.76,
+   "fim": 18.08
+  },
+  {
+   "palavra": "deixa",
+   "inicio": 18.08,
+   "fim": 18.34
+  },
+  {
+   "palavra": "o",
+   "inicio": 18.34,
+   "fim": 18.48
+  },
+  {
+   "palavra": "mundo",
+   "inicio": 18.48,
+   "fim": 18.62
+  },
+  {
+   "palavra": "de",
+   "inicio": 18.62,
+   "fim": 18.78
+  },
+  {
+   "palavra": "alguém",
+   "inicio": 18.78,
+   "fim": 18.94
+  },
+  {
+   "palavra": "mais",
+   "inicio": 18.94,
+   "fim": 19.28
+  },
+  {
+   "palavra": "bonito.",
+   "inicio": 19.28,
+   "fim": 19.6
+  },
+  {
+   "palavra": "E",
+   "inicio": 20.62,
+   "fim": 20.78
+  },
+  {
+   "palavra": "manda",
+   "inicio": 20.78,
+   "fim": 20.98
+  },
+  {
+   "palavra": "isso",
+   "inicio": 20.98,
+   "fim": 21.16
+  },
+  {
+   "palavra": "para",
+   "inicio": 21.16,
+   "fim": 21.34
+  },
+  {
+   "palavra": "a",
+   "inicio": 21.34,
+   "fim": 21.6
+  },
+  {
+   "palavra": "sua",
+   "inicio": 21.6,
+   "fim": 21.68
+  },
+  {
+   "palavra": "pessoa",
+   "inicio": 21.68,
+   "fim": 22.04
+  },
+  {
+   "palavra": "favorita.",
+   "inicio": 22.04,
+   "fim": 22.54
+  }
+ ]
+}
